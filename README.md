@@ -9,13 +9,15 @@
 5) NumberOperation: Base class for number-based analysis.
 6) PrimeCheck, Factorial, EvenOdd: Perform specific number analysis tasks.
 
-#Inheritance Structure
+# Inheritance Structure
+
 1) Arithmetic classes inherit from MathematicalOperation.
 2) Geometry classes inherit from Shape.
 3) Number analysis classes inherit from NumberOperation.
 4) Inheritance is used to reuse common data and behavior while allowing each class to implement its own logic.
 
-#Encapsulation
+# Encapsulation
+
 1)Encapsulation is applied by declaring all attributes as private and providing access through public methods only. This prevents direct modification of internal data and ensures safe and controlled use of the library.
 
 
